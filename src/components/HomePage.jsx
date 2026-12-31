@@ -1,6 +1,7 @@
 import Nav from "./Nav.jsx";
 import PageHeading from "./PageHeading.jsx";
 import AnimatedCardGrid from "./AnimatedCardGrid.jsx";
+import { home } from "../data/site.js";
 
 export default function HomePage({ current, onNavigate }) {
   return (
@@ -8,7 +9,7 @@ export default function HomePage({ current, onNavigate }) {
       {/* 复用：Nav 和 PageHeading 都和文字实验室共享，只是 PageHeading 的 props 换了内容 */}
       <article className="hero-stage panel-full">
         <Nav current={current} onNavigate={onNavigate} />
-        <PageHeading title="关于我" subtitle="项目，创意，灵感，心得，我的作品" />
+        <PageHeading title={home.heroTitle} subtitle={home.heroSubtitle} />
       </article>
 
       {/* 下面这两张卡只在首页用、也不复杂，就直接写在这儿——不必为了拆而拆 */}
